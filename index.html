@@ -1,0 +1,617 @@
+<!-- HELLO
+-
+DevFolio is a minimal, clean, lightweight and fully responsive template for Devlopers!
+Created by Anil Seervi.
+-
+GitHub repo: https://github.com/AnilSeervi/DevFolio
+README: https://github.com/AnilSeervi/DevFolio/blob/master/README.md
+-
+Have fun creating your portfolio on this template!!! -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+    <!-- Title: add your Portfolio websites's title here -->
+    <title>Mohammed Seif-Aldin | Senior Flutter Developer</title>
+
+    <!-- Add some coding keywords below, Ex: (javascript, yourusername, etc) -->
+    <meta name="keywords" content="[username], [name], skill" />
+
+    <!-- Improve your SEO by adding a small descrption of you -->
+    <meta name="description" content="[Your name here] | Developer" />
+
+    <!-- Add a your png Logo to the assets folder and change the href attr accordingly  -->
+    <link rel="icon" type="image/png" href="./assets/devfolio-logo.png" />
+
+    <!-- Add your primary-theme color for the value of content -->
+    <meta name="theme-color" content="#36d1dc" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <!-- Fill content with the URL of this portfolio you'll host -->
+    <meta property="og:url" content="https://devfolio.js.org/" />
+    <!-- Fill content with the title of your portfolio(Recommended to use what you put in <title> tag) -->
+    <meta property="og:title" content="[Your name here] | Developer" />
+    <!-- Give a short description that'll show up when you/someone shares your portfolio on different platform -->
+    <meta property="og:description" content="Made using DevFolio Template" />
+    <!-- Add a thumbnail image in assets folder and fill the content attr with URL to that thumbnail 
+      so that a thumbnail image of your portfolio is shown while shared on other platform -->
+    <meta
+      property="og:image"
+      content="https://devfolio.js.org/assets/devfolio.png"
+    />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <!-- Again fill content attr with the URL of this portfolio you'll host -->
+    <meta property="twitter:url" content="https://devfolio.js.org" />
+    <!-- Recommended to use the same text used within <title> element -->
+    <meta property="twitter:title" content="[Your name here] | Developer" />
+    <!-- short description that shows up while your portfolio is shared -->
+    <meta
+      property="twitter:description"
+      content="Made using DevFolio Template"
+    />
+    <!-- Fill content with the URL to the thumbnail image that you'll put in the assets folder -->
+    <meta
+      property="twitter:image"
+      content="https://anilseervi.vercel.app/assets/devfolio.png"
+    />
+
+    <!-- link tags -->
+    <link rel="preload" as="style" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+
+    <style>
+      #contact {
+        padding-bottom: 6rem;
+      }
+      #contact .contact-wrapper {
+        margin-top: 2rem;
+        max-width: 90rem;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      #contact .contact-panel {
+        text-align: left;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 2rem;
+        padding: 3.2rem 2.4rem 2.4rem;
+        box-shadow: 0 2.4rem 6rem rgba(0, 0, 0, 0.12);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      @media (max-width: 37.5em) {
+        #contact .contact-panel {
+          padding: 2.4rem 1.6rem 2rem;
+          border-radius: 1.4rem;
+        }
+      }
+      #contact .contact-panel__intro {
+        margin-bottom: 2.8rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      #contact .contact-panel__lead {
+        font-size: 2.2rem;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin-bottom: 0.8rem;
+        color: inherit;
+      }
+      #contact .contact-panel__text {
+        font-size: 1.65rem;
+        line-height: 1.65;
+        opacity: 0.92;
+        max-width: 52rem;
+        margin: 0;
+      }
+      #contact .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+        gap: 1.4rem;
+      }
+      #contact .contact-tile {
+        display: flex;
+        align-items: flex-start;
+        gap: 1.4rem;
+        padding: 1.6rem 1.8rem;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 1.2rem;
+        color: inherit;
+        text-decoration: none;
+        transition: transform 0.2s ease, background 0.2s ease,
+          border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+      #contact .contact-tile:hover {
+        transform: translateY(-2px);
+        background: rgba(255, 255, 255, 0.12);
+        border-color: rgba(255, 255, 255, 0.28);
+        box-shadow: 0 1rem 2.4rem rgba(0, 0, 0, 0.1);
+      }
+      #contact .contact-tile:focus-visible {
+        outline: 2px solid rgba(255, 255, 255, 0.85);
+        outline-offset: 3px;
+      }
+      #contact .contact-tile__icon {
+        width: 4.6rem;
+        height: 4.6rem;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.12);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        flex-shrink: 0;
+      }
+      #contact .contact-tile__body {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        min-width: 0;
+        text-align: left;
+      }
+      #contact .contact-tile__title {
+        font-size: 1.35rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        opacity: 0.88;
+      }
+      #contact .contact-tile__detail {
+        font-size: 1.55rem;
+        font-weight: 600;
+        line-height: 1.4;
+        word-break: break-word;
+      }
+      #contact .contact-tile--wide {
+        grid-column: 1 / -1;
+      }
+      @media (min-width: 48em) {
+        #contact .contact-tile--wide {
+          grid-column: span 2;
+        }
+      }
+      #contact .contact-panel__foot {
+        margin-top: 2.8rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.6rem;
+      }
+      #contact .contact-back-top {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        padding: 0.85rem 1.6rem;
+        font-size: 1.4rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: inherit;
+        text-decoration: none;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 999px;
+        transition: background 0.2s ease, border-color 0.2s ease;
+      }
+      #contact .contact-back-top:hover {
+        background: rgba(255, 255, 255, 0.12);
+        border-color: rgba(255, 255, 255, 0.55);
+      }
+      #contact .contact-copy {
+        font-size: 1.35rem;
+        opacity: 0.75;
+        margin: 0;
+      }
+    </style>
+
+    <!-- FontAwesome Icons link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+      integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script defer src="./javascript/scrollreveal.min.js"></script>
+    <script
+      defer
+      type="text/javascript"
+      src="./javascript/scrollveal.js"
+    ></script>
+
+    <!-- Remove Google Analytics once you have your portfolio website set-up -->
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=UA-122228201-4"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag("js", new Date())
+
+      gtag("config", "UA-122228201-4")
+    </script>
+    <!-- End of Google Analytics -->
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <div id="hero">
+      <section class="container">
+        <h1 class="hero-title">
+          Hi, my name is <span class="text-color-main name">Saif</span>
+          <br />
+          I'm a Senior Flutter Developer.
+        </h1>
+        <p class="hero-cta">
+          <a class="cta-btn cta-btn--hero" href="#about">Get in touch</a>
+        </p>
+      </section>
+      <a href="#about" class="scroll-down-link" aria-label="scroll-down">
+        <div class="scroll-down"></div
+      ></a>
+    </div>
+    <!-- /END Hero Section -->
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="row about-wrapper">
+          <div class="about-wrapper__image">
+            <div class="profile-photo-frame">
+              <img
+                class="img-fluid profile-photo"
+                src="./assets/profile.jpg"
+                alt="Profile Image"
+                width="280"
+                height="280"
+              />
+            </div>
+          </div>
+          <div class="about-wrapper__info">
+            <p class="about-wrapper__info-text">
+              I'm a Senior Flutter Developer with 4 years of experience in the industry. I've worked on a variety of projects, from small mobile apps to large scale enterprise solutions.
+            </p>
+            <span class="about-wrapper__cta">
+              <a
+                href="./assets/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-btn cta-btn--resume"
+                >Open Resume</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END About Section -->
+
+    <!--Projects Section-->
+    <section id="projects">
+      <div class="container">
+        <div class="project-wrapper">
+          <h2 class="section-title dark-blue-text">Projects</h2>
+
+          <!-- Each .row is a project -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">Zahma</h3>
+              <p class="project-wrapper__text-info">
+                Smart commute planning app that optimizes routes based on
+                arrival time, with real-time tracking and traffic disruption
+                alerts.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >See Live</a
+                >
+                <a href="#" target="_blank" class="cta-btn text-color-main"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+
+            <div class="project-wrapper__image">
+              <a href="#" target="_blank" rel="noopener noreferrer">
+                <div class="thumbnail rounded">
+                  <img
+                    src="./assets/zahma.png"
+                    class="img-fluid"
+                    alt="Zahma — smart commute planning app screenshot"
+                    width="1366"
+                    height="767"
+                  />
+                </div>
+              </a>
+            </div>
+          </article>
+          <!-- /END Project -->
+
+          <!-- Each .row is a project -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">Zeenar</h3>
+              <p class="project-wrapper__text-info">
+                Event planning platform for booking venues, catering, and
+                entertainment, with integrated chat and secure escrow-based
+                payments.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >See Live</a
+                >
+                <a href="#" target="_blank" class="cta-btn text-color-main"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+
+            <div class="project-wrapper__image">
+              <a href="#" target="_blank" rel="noopener noreferrer">
+                <div class="thumbnail rounded">
+                  <img
+                    src="./assets/zeenar.png"
+                    class="img-fluid"
+                    alt="Zeenar — event planning platform screenshot"
+                    width="1366"
+                    height="767"
+                  />
+                </div>
+              </a>
+            </div>
+          </article>
+          <!-- /END Project -->
+
+          <!-- Each .row is a project -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">Malmoom</h3>
+              <p class="project-wrapper__text-info">
+                Pet supplies e-commerce app with a smooth shopping experience,
+                offering food, medications, and secure online payments.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >See Live</a
+                >
+                <a href="#" target="_blank" class="cta-btn text-color-main"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+
+            <div class="project-wrapper__image">
+              <a href="#" target="_blank" rel="noopener noreferrer">
+                <div class="thumbnail rounded">
+                  <img
+                    src="./assets/malmoom.png"
+                    class="img-fluid"
+                    alt="Malmoom — pet supplies e-commerce app screenshot"
+                    width="1366"
+                    height="767"
+                  />
+                </div>
+              </a>
+            </div>
+          </article>
+          <!-- /END Project -->
+
+          <!-- Each .row is a project -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">Raseed Fawri</h3>
+              <p class="project-wrapper__text-info">
+                Mobile recharge management app for shop owners, featuring
+                transaction tracking, debt management, and transfer history.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >See Live</a
+                >
+                <a href="#" target="_blank" class="cta-btn text-color-main"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+
+            <div class="project-wrapper__image">
+              <a href="#" target="_blank" rel="noopener noreferrer">
+                <div class="thumbnail rounded">
+                  <img
+                    src="./assets/raseed-fawri.jpg"
+                    class="img-fluid"
+                    alt="Raseed Fawri — mobile recharge management app screenshot"
+                    width="1366"
+                    height="767"
+                  />
+                </div>
+              </a>
+            </div>
+          </article>
+          <!-- /END Project -->
+
+          <!-- Each .row is a project -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">Al-Mufakkir</h3>
+              <p class="project-wrapper__text-info">
+                E-learning platform for Syrian students with structured courses
+                and automated tests to enhance learning and retention.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >See Live</a
+                >
+                <a href="#" target="_blank" class="cta-btn text-color-main"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+
+            <div class="project-wrapper__image">
+              <a href="#" target="_blank" rel="noopener noreferrer">
+                <div class="thumbnail rounded">
+                  <img
+                    src="./assets/project-al-mufakkir.png"
+                    class="img-fluid"
+                    alt="Al-Mufakkir — e-learning platform screenshot"
+                    width="1366"
+                    height="767"
+                  />
+                </div>
+              </a>
+            </div>
+          </article>
+          <!-- /END Project -->
+        </div>
+      </div>
+    </section>
+    <!-- End Projects Section -->
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-wrapper">
+          <div class="contact-panel">
+            <header class="contact-panel__intro">
+              <p class="contact-panel__lead">Let’s talk</p>
+              <p class="contact-panel__text">
+                Reach out for Flutter work, collaborations, or a quick chat. Use
+                any channel below—I'll get back to you as soon as I can.
+              </p>
+            </header>
+
+            <div class="contact-grid">
+              <a
+                class="contact-tile"
+                href="https://wa.me/963992611936"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-tile__icon" aria-hidden="true">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </span>
+                <span class="contact-tile__body">
+                  <span class="contact-tile__title">WhatsApp</span>
+                  <span class="contact-tile__detail">+963 992 611 936</span>
+                </span>
+              </a>
+
+              <a
+                class="contact-tile contact-tile--wide"
+                href="mailto:mohammedseifaldin@gmail.com"
+              >
+                <span class="contact-tile__icon" aria-hidden="true">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <span class="contact-tile__body">
+                  <span class="contact-tile__title">Email</span>
+                  <span class="contact-tile__detail"
+                    >mohammedseifaldin@gmail.com</span
+                  >
+                </span>
+              </a>
+
+              <a
+                class="contact-tile"
+                href="https://www.linkedin.com/in/mo-seif-aldin-sy"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-tile__icon" aria-hidden="true">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </span>
+                <span class="contact-tile__body">
+                  <span class="contact-tile__title">LinkedIn</span>
+                  <span class="contact-tile__detail">mo-seif-aldin-sy</span>
+                </span>
+              </a>
+
+              <a
+                class="contact-tile"
+                href="https://www.facebook.com/share/1L9hyg5QCi/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-tile__icon" aria-hidden="true">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </span>
+                <span class="contact-tile__body">
+                  <span class="contact-tile__title">Facebook</span>
+                  <span class="contact-tile__detail">Profile</span>
+                </span>
+              </a>
+
+              <a
+                class="contact-tile"
+                href="https://github.com/mohammedseifaldin"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-tile__icon" aria-hidden="true">
+                  <i class="fa-brands fa-github"></i>
+                </span>
+                <span class="contact-tile__body">
+                  <span class="contact-tile__title">GitHub</span>
+                  <span class="contact-tile__detail">mohammedseifaldin</span>
+                </span>
+              </a>
+            </div>
+
+            <footer class="contact-panel__foot">
+              <a href="#hero" class="contact-back-top" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+                <span>Back to top</span>
+              </a>
+              <p class="contact-copy">
+                &copy; <span id="year"></span> Mohammed Seif-Aldin
+              </p>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END Contact Section -->
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear()
+    </script>
+    <script src="./javascript/vanilla-tilt.min.js"></script>
+    <script type="text/javascript" src="./javascript/valtilt.js"></script>
+  </body>
+</html>
