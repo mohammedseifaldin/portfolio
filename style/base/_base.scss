@@ -2,13 +2,41 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: $font-family;
 }
+
 html {
   font-size: 62.5%;
   scroll-behavior: smooth;
+  scroll-padding-top: $nav-height;
+  color-scheme: dark;
 }
+
 body {
+  font-family: $font-family;
   text-align: center;
-  line-height: 1.5;
+  line-height: 1.6;
+  background: $bg-color;
+  color: $white-color;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(94, 234, 212, 0.28);
+  color: $white-color;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  font-family: inherit;
 }

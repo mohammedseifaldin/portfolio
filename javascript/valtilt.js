@@ -1,8 +1,10 @@
-let tilt = document.querySelectorAll(".rounded");
-VanillaTilt.init(tilt, {
-  max: 3,
-  speed: 500,
-  scale: 1.05,
-  glare: true,
-  "max-glare": 0.3,
-});
+const tilt = document.querySelectorAll(".rounded");
+if (tilt.length && window.VanillaTilt && window.innerWidth > 768) {
+  VanillaTilt.init(tilt, {
+    max: 4,
+    speed: 600,
+    scale: 1.02,
+    glare: true,
+    "max-glare": 0.18,
+  });
+}

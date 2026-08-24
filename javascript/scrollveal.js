@@ -1,77 +1,91 @@
 const defaultProps = {
   easing: "cubic-bezier(0.5, 0, 0, 1)",
-  distance: "30px",
+  distance: "24px",
   origin: "bottom",
-  duration: 1000,
+  duration: 800,
   desktop: true,
   mobile: true,
 };
-// Hero Section
+
+ScrollReveal().reveal(".hero-eyebrow", {
+  ...defaultProps,
+  delay: 200,
+  distance: "0px",
+});
 ScrollReveal().reveal(".hero-title", {
   ...defaultProps,
-  delay: 500,
+  delay: 400,
   origin: window.innerWidth > 768 ? "left" : "bottom",
 });
 ScrollReveal().reveal(".name", {
   ...defaultProps,
   distance: "0px",
-  delay: 700,
-  scale: 0,
+  delay: 550,
+  scale: 0.96,
+});
+ScrollReveal().reveal(".hero-lead", {
+  ...defaultProps,
+  delay: 650,
+  origin: window.innerWidth > 768 ? "left" : "bottom",
 });
 ScrollReveal().reveal(".hero-cta", {
   ...defaultProps,
-  delay: 1200,
+  delay: 800,
   origin: window.innerWidth > 768 ? "left" : "bottom",
+});
+ScrollReveal().reveal(".hero-socials", {
+  ...defaultProps,
+  delay: 950,
+  origin: "bottom",
 });
 ScrollReveal().reveal(".scroll-down-link", {
   ...defaultProps,
-  delay: 2000,
+  delay: 1200,
   origin: "top",
 });
 
-/* About Section */
+ScrollReveal().reveal(".section-eyebrow", {
+  ...defaultProps,
+  delay: 150,
+  distance: "0px",
+});
 ScrollReveal().reveal(".section-title", {
   ...defaultProps,
-  delay: 400,
+  delay: 250,
   distance: "0px",
 });
 ScrollReveal().reveal(".about-wrapper__image", {
   ...defaultProps,
-  delay: 600,
-  scale: 0.5,
+  delay: 350,
+  scale: 0.96,
 });
-
 ScrollReveal().reveal(".about-wrapper__info", {
   ...defaultProps,
-  delay: 700,
-  distance: "100px",
-  origin: window.innerWidth > 768 ? "left" : "top",
-});
-
-/* Projects Section */
-ScrollReveal().reveal(".project-wrapper__text", {
-  ...defaultProps,
-  delay: 600,
+  delay: 450,
   origin: window.innerWidth > 768 ? "left" : "bottom",
 });
-
-ScrollReveal().reveal(".project-wrapper__image", {
+ScrollReveal().reveal(".skill-tag", {
   ...defaultProps,
-  delay: 600,
-  scale: 0.9,
-  origin: window.innerWidth > 768 ? "right" : "bottom",
+  delay: 200,
+  interval: 60,
+  distance: "12px",
 });
 
-/* Contact Section */
+ScrollReveal().reveal(".project-card", {
+  ...defaultProps,
+  delay: 200,
+  interval: 120,
+  distance: "28px",
+});
+
 ScrollReveal().reveal(".contact-panel", {
   ...defaultProps,
-  delay: 400,
-  distance: "40px",
+  delay: 250,
+  distance: "28px",
 });
-
 ScrollReveal().reveal(".contact-tile", {
   ...defaultProps,
-  delay: 300,
-  interval: 80,
-  distance: "24px",
+  delay: 180,
+  interval: 70,
+  distance: "18px",
 });

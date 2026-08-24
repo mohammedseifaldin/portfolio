@@ -1,88 +1,124 @@
 #projects {
-  background-color: $light-white;
-  color: $dark-blue-text;
-  margin-top: -15rem;
-  padding-top: 15rem;
-  @include respond(tab-land) {
-    margin-top: 0;
-    padding-top: 5rem;
-  }
-  @include respond(phone) {
-    padding-bottom: 1px;
-  }
+  background: $bg-color;
+  color: $white-color;
+  padding-top: 2rem;
+  padding-bottom: 8rem;
+
   .project-wrapper {
-    margin-bottom: 15rem;
+    margin-bottom: 0;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 3.2rem;
+  align-items: center;
+  padding: 1.6rem;
+  text-align: left;
+  background: $surface-color;
+  border: 1px solid $border-color;
+  border-radius: $radius-lg;
+  box-shadow: 0 1.6rem 4rem rgba(0, 0, 0, 0.22);
+  transition: transform 0.25s ease, border-color 0.25s ease,
+    box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: rgba(94, 234, 212, 0.28);
+    box-shadow: 0 2.2rem 4.8rem rgba(0, 0, 0, 0.32);
+  }
+
+  &:nth-child(even) {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+
+    .project-card__media {
+      order: 2;
+    }
+  }
+
+  @include respond(tab-port) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.2rem;
+
+    &:nth-child(even) {
+      grid-template-columns: 1fr;
+
+      .project-card__media {
+        order: 0;
+      }
+    }
+
+    &:hover {
+      transform: none;
+    }
+  }
+
+  &__media {
+    overflow: hidden;
+    border-radius: $radius-md;
+    background: $surface-elevated;
+    border: 1px solid $border-color;
+  }
+
+  &__image {
+    width: 100%;
+    height: auto;
+    max-height: 34rem;
+    object-fit: cover;
+    display: block;
+    vertical-align: middle;
+  }
+
+  &__body {
+    padding: 1.2rem 1.2rem 1.2rem 0.4rem;
+
+    @include respond(tab-port) {
+      padding: 0.4rem 0.8rem 1.2rem;
+    }
+  }
+
+  &__title {
+    font-size: 2.6rem;
+    font-weight: 600;
+    margin-bottom: 1.2rem;
+    color: $white-color;
+
     @include respond(phone) {
-      margin-bottom: 0rem;
+      font-size: 2.2rem;
     }
-    .row {
-      margin: 0;
-      margin-bottom: 8rem;
-      @include respond(phone) {
-        margin-bottom: 4rem;
-      }
-    }
-    &__text {
-      width: 100%;
-      text-align: left;
-      @include respond(tab-land) {
-        margin-bottom: 4.8rem;
-      }
-      @include respond(phone) {
-        margin-bottom: 2.5rem;
-      }
-      &-title {
-        font-weight: bold;
-        margin-bottom: 1.8rem;
-        font-size: $mid-font-size;
+  }
 
-        @include respond(phone) {
-          font-size: 2rem;
-        }
-      }
+  &__info {
+    font-size: 1.6rem;
+    line-height: 1.7;
+    color: $muted-color;
+    margin-bottom: 1.8rem;
+  }
+}
 
-      &-info {
-        margin-bottom: 1.5rem;
-      }
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
 
-      &-btns {
-        width: 100%;
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-      }
-    }
-
-    &__image {
-      width: 90%;
-      margin: 0 auto;
-
-      @include respond(tab-land) {
-        width: 100%;
-        margin: 0;
-      }
-      & .thumbnail {
-        border: none;
-        border-radius: 1.2rem;
-        overflow: hidden;
-        box-shadow: 8px 8px 9px 7px rgba(174, 174, 192, 0.4),
-          -5px -5px 15px 7px #ffffff;
-
-        .img-fluid {
-          width: 100%;
-          height: auto;
-          vertical-align: middle;
-          border-radius: 1.2rem;
-          display: block;
-        }
-        @include respond(phone) {
-          box-shadow: none;
-          border: 1px solid #d2d2d2;
-          border-radius: 1.2rem;
-          margin-bottom: 3.2rem;
-          transform: none;
-        }
-      }
-    }
+  li {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: $primary-color;
+    background: rgba(94, 234, 212, 0.08);
+    border: 1px solid rgba(94, 234, 212, 0.18);
+    border-radius: 999px;
+    padding: 0.4rem 1rem;
   }
 }
