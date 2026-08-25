@@ -30,7 +30,7 @@
   }
 
   .contact-panel {
-    text-align: left;
+    text-align: start;
     background: rgba(18, 24, 38, 0.78);
     border: 1px solid $border-color;
     border-radius: $radius-lg;
@@ -126,7 +126,7 @@
     flex-direction: column;
     gap: 0.35rem;
     min-width: 0;
-    text-align: left;
+    text-align: start;
   }
 
   .contact-tile__title {
@@ -143,6 +143,10 @@
     line-height: 1.4;
     word-break: break-word;
     color: $white-color;
+
+    &[dir="ltr"] {
+      unicode-bidi: isolate;
+    }
   }
 
   .contact-panel__foot {

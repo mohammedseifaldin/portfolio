@@ -77,6 +77,11 @@ ScrollReveal().reveal(".project-card", {
   interval: 120,
   distance: "28px",
 });
+ScrollReveal().reveal(".more-work", {
+  ...defaultProps,
+  delay: 250,
+  distance: "28px",
+});
 
 ScrollReveal().reveal(".contact-panel", {
   ...defaultProps,

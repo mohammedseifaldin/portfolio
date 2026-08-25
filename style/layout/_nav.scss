@@ -68,6 +68,32 @@
     }
   }
 
+  &__lang {
+    font-family: inherit;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1;
+    color: $muted-color;
+    background: transparent;
+    border: 1px solid $border-color;
+    border-radius: 999px;
+    padding: 0.55rem 1.2rem;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: $white-color;
+      border-color: rgba(94, 234, 212, 0.45);
+      background: rgba(94, 234, 212, 0.08);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $primary-color;
+      outline-offset: 3px;
+    }
+  }
+
   @include respond(tab-port-sm) {
     &__toggle {
       display: inline-flex;
@@ -96,7 +122,14 @@
     &__links a:not(.cta-btn) {
       padding: 1rem 1.2rem;
       border-radius: $radius-sm;
-      text-align: left;
+      text-align: start;
+    }
+
+    &__lang {
+      margin-top: 0.6rem;
+      width: 100%;
+      text-align: center;
+      padding: 1rem 1.2rem;
     }
 
     &__links .cta-btn {

@@ -1,0 +1,50 @@
+html[dir="rtl"] {
+  body {
+    font-family: "Cairo", $font-family;
+  }
+
+  h1,
+  h2,
+  h3,
+  .hero-title,
+  .section-title,
+  .site-nav__logo,
+  .about-stats__value,
+  .contact-panel__lead {
+    font-family: "Cairo", $font-display;
+    letter-spacing: 0;
+  }
+
+  .cta-btn,
+  .section-eyebrow,
+  .more-work__group-title {
+    font-family: "Cairo", $font-family;
+  }
+
+  .section-eyebrow,
+  .hero-eyebrow,
+  .more-work__eyebrow,
+  .more-work__group-title,
+  .contact-tile__title,
+  .contact-back-top {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .project-card:nth-child(even) {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+
+    .project-card__media {
+      order: 0;
+    }
+  }
+
+  .more-work__group {
+    grid-template-columns: minmax(16rem, max-content) minmax(0, 1fr);
+  }
+
+  .contact-tile__detail[dir="ltr"] {
+    unicode-bidi: isolate;
+    text-align: end;
+  }
+}

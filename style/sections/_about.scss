@@ -27,7 +27,7 @@
       height: 100%;
       justify-content: center;
       flex-direction: column;
-      text-align: left;
+      text-align: start;
 
       @include respond(tab-port) {
         align-items: center;

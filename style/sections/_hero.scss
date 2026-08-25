@@ -43,7 +43,7 @@
   .container {
     position: relative;
     z-index: 1;
-    text-align: left;
+    text-align: start;
 
     @include respond(tab-port) {
       text-align: center;
